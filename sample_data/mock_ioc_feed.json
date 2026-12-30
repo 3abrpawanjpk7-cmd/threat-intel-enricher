@@ -1,0 +1,26 @@
+{
+"185.220.101.4": {
+"ioc_type": "ipv4",
+"score": 92,
+"asn": "AS205100",
+"isp": "F3 Netze e.V.",
+"country": "DE",
+"tags": ["tor-exit-node", "ssh-bruteforce"],
+"reports_count": 412
+},
+"evil-c2.example": {
+"ioc_type": "domain",
+"score": 78,
+"asn": "AS13335",
+"isp": "Cloudflare",
+"country": "US",
+"tags": ["phishing", "c2-candidate"],
+"reports_count": 39
+},
+"44d88612fea8a8f36de82e1278abb02f": {
+"ioc_type": "md5",
+"score": 99,
+"tags": ["eicar-test", "malware-sample"],
+"reports_count": 1200
+}
+}
